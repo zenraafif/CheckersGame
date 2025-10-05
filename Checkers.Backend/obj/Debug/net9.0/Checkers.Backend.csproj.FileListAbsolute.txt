@@ -1,0 +1,11 @@
+C:\Users\Zenra Afif\Documents\CSharp\CheckersGame\Checkers.Backend\obj\Debug\net9.0\Checkers.Backend.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Zenra Afif\Documents\CSharp\CheckersGame\Checkers.Backend\obj\Debug\net9.0\Checkers.Backend.AssemblyInfoInputs.cache
+C:\Users\Zenra Afif\Documents\CSharp\CheckersGame\Checkers.Backend\obj\Debug\net9.0\Checkers.Backend.AssemblyInfo.cs
+C:\Users\Zenra Afif\Documents\CSharp\CheckersGame\Checkers.Backend\obj\Debug\net9.0\Checkers.Backend.csproj.CoreCompileInputs.cache
+C:\Users\Zenra Afif\Documents\CSharp\CheckersGame\Checkers.Backend\bin\Debug\net9.0\Checkers.Backend.deps.json
+C:\Users\Zenra Afif\Documents\CSharp\CheckersGame\Checkers.Backend\bin\Debug\net9.0\Checkers.Backend.dll
+C:\Users\Zenra Afif\Documents\CSharp\CheckersGame\Checkers.Backend\bin\Debug\net9.0\Checkers.Backend.pdb
+C:\Users\Zenra Afif\Documents\CSharp\CheckersGame\Checkers.Backend\obj\Debug\net9.0\Checkers.Backend.dll
+C:\Users\Zenra Afif\Documents\CSharp\CheckersGame\Checkers.Backend\obj\Debug\net9.0\refint\Checkers.Backend.dll
+C:\Users\Zenra Afif\Documents\CSharp\CheckersGame\Checkers.Backend\obj\Debug\net9.0\Checkers.Backend.pdb
+C:\Users\Zenra Afif\Documents\CSharp\CheckersGame\Checkers.Backend\obj\Debug\net9.0\ref\Checkers.Backend.dll
