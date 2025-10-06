@@ -1,6 +1,9 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Data;
+using System.Linq;
+using Checkers.Backend.Interfaces;
+using Checkers.Backend.Models;
+using Checkers.Backend.Services;
 
 class Program
 {
@@ -8,7 +11,6 @@ class Program
     {
         // Initialize board
         IBoard board = new Board();
-        // board.PrintBoard();
 
         // Create players
         var players = new List<IPlayer>
@@ -19,190 +21,98 @@ class Program
 
         // Initialize game controller
         var game = new GameController(board, players);
-        // subscribe to event
-        void OnMoveAppliedHandler(ISquare from, ISquare to)
-        {
-            Console.WriteLine("Piece moved from " + from.Position + " to " + to.Position);
-        }
-        game.OnMoveApplied += OnMoveAppliedHandler;
 
+        // Subscribe to move event
+        game.OnMoveApplied = (from, to) =>
+        {
+            Console.WriteLine($"Piece moved from {from.Position.X},{from.Position.Y} to {to.Position.X},{to.Position.Y}");
+        };
 
         game.StartGame();
 
         while (true)
         {
             Console.WriteLine();
-            Console.WriteLine($"Current Player: {game.CurrentPlayer.Name}");
-    
-            // GET ALL VALID
+            Console.WriteLine($"Current Player: {game.CurrentPlayer.Name} ({game.CurrentPlayer.Color})");
+
+            // Get all valid pieces and their moves
             var movable = game.GetMovablePieces(game.CurrentPlayer.Color);
 
-            // Show all pieces and their moves
-            foreach (var kvp in movable)
+            if (movable.Count == 0)
             {
-                Console.WriteLine($"Piece at ({kvp.Key.Position.X},{kvp.Key.Position.Y}) can move to: " +
-                    string.Join(", ", kvp.Value.Select(m => $"({m.x},{m.y})")));
+                Console.WriteLine("No available moves. Game over!");
+                break;
             }
 
-            // Movable list pieces
+            // Show available pieces
             int index = 1;
-            Console.WriteLine("Select a piece you want to move :");
+            Console.WriteLine("Select a piece you want to move:");
 
-            // Put all movable pieces into a list so we can access by index
             var movableList = movable.ToList();
 
-            // Show options
             foreach (var kvp in movableList)
             {
-                Console.WriteLine($"{index}. {kvp.Key.Position.X},{kvp.Key.Position.Y}");
+                Console.WriteLine($"{index}. ({kvp.Key.Position.X},{kvp.Key.Position.Y})");
                 index++;
             }
 
-//////            // Program.cs (or Project.cs) right after you compute movable pieces
-            var captures = game.GetAllCaptures(game.CurrentPlayer.Color);
-            if (captures.Any())
-            {
-                Console.WriteLine("DEBUG: Captures detected by logic:");
-                foreach (var c in captures)
-                {
-                    var from = c.From;
-                    var cap = c.Captured;
-                    var to = c.To;
-                    Console.WriteLine($"  From ({from.X},{from.Y}) captures ({cap.X},{cap.Y}) -> lands ({to.X},{to.Y})");
-                    // Also print pieces/emptiness around these coordinates:
-                    var fromSq = board.GetSquare(from.X, from.Y);
-                    var capSq = board.GetSquare(cap.X, cap.Y);
-                    var toSq = board.GetSquare(to.X, to.Y);
-                    Console.WriteLine($"    from IsEmpty={fromSq.IsEmpty} piece={(fromSq.IsEmpty ? "null" : fromSq.Piece!.Color.ToString())}");
-                    Console.WriteLine($"    captured IsEmpty={capSq.IsEmpty} piece={(capSq.IsEmpty ? "null" : capSq.Piece!.Color.ToString())}");
-                    Console.WriteLine($"    landing IsEmpty={toSq.IsEmpty}");
-                }
-            }
-            else
-            {
-                Console.WriteLine("DEBUG: No captures detected.");
-            }
-//////////
-
-
-            // Read user input
-            Console.Write("Enter number: ");
+            Console.Write("Enter number (or 'exit'): ");
             string? input = Console.ReadLine();
-
-            if (int.TryParse(input, out int choice) && choice > 0 && choice <= movableList.Count)
-            {
-                // Select piece
-                var selectedPiece = movableList[choice - 1].Key;
-                var validMoves = movableList[choice - 1].Value;
-
-                Console.WriteLine($"You selected piece at {selectedPiece.Position.X},{selectedPiece.Position.Y}");
-                Console.WriteLine("Now, select a position you want to move :");
-
-                // Show only this piece’s valid moves
-                int indexPosition = 1;
-                foreach (var moveList in validMoves)
-                {
-                    Console.WriteLine($"{indexPosition}. ({moveList.x},{moveList.y})");
-                    indexPosition++;
-                }
-
-                Console.Write("Enter a number: ");
-                string? inputMove = Console.ReadLine();
-
-                if (int.TryParse(inputMove, out int moveChoice) && moveChoice > 0 && moveChoice <= validMoves.Count)
-                {
-                    var chosenMove = validMoves[moveChoice - 1];
-
-                    // Build Move object
-                    var move = new Move(
-                        new Position(selectedPiece.Position.X, selectedPiece.Position.Y),
-                        new Position(chosenMove.x, chosenMove.y)
-                    );
-
-                    if (game.ValidateMove(move))
-                    {
-                        game.ApplyMove(move);
-                        board.PrintBoard();
-                        Console.WriteLine($"Moved from ({move.From.X},{move.From.Y}) to ({move.To.X},{move.To.Y})");
-                    }
-                    else
-                    {
-                        Console.WriteLine("Invalid move.");
-                    }
-
-                    // Console.WriteLine($"You chose to move from ({selectedPiece.Position.X},{selectedPiece.Position.Y}) " +
-                    //                   $"to ({chosenMove.x},{chosenMove.y})");
-
-                    // Example: actually apply the move
-                    // game.ApplyMove(new Move(selectedPiece.Position, new Position(chosenMove.x, chosenMove.y)));
-                }
-                else
-                {
-                    Console.WriteLine("Invalid move selection.");
-                }
-            }
-            else
-            {
-                Console.WriteLine("Invalid selection.");
-            }
-
-            
-
-            if (input.Trim().Equals("exit", StringComparison.OrdinalIgnoreCase))
+            if (input?.Trim().Equals("exit", StringComparison.OrdinalIgnoreCase) == true)
             {
                 Console.WriteLine("Exiting game...");
                 break;
             }
-            
-            // Create move
-            // var move = new Move(
-            //     new Position(fromX, fromY),
-            //     new Position(toX, toY)
-            // );
-            // Split input safely (ignoring extra spaces)
-            // var parts = input.Split(' ', StringSplitOptions.RemoveEmptyEntries);
 
-            // if (parts.Length != 4 ||
-            //     !int.TryParse(parts[0], out int fromX) ||
-            //     !int.TryParse(parts[1], out int fromY) ||
-            //     !int.TryParse(parts[2], out int toX) ||
-            //     !int.TryParse(parts[3], out int toY))
-            // {
-            //     Console.WriteLine("Please enter 4 numbers separated by spaces.");
-            //     continue;
-            // }
+            if (!int.TryParse(input, out int choice) || choice <= 0 || choice > movableList.Count)
+            {
+                Console.WriteLine("Invalid selection.");
+                continue;
+            }
 
-            // Piece
+            // Selected piece
+            var selectedPiece = movableList[choice - 1].Key;
+            var validMoves = movableList[choice - 1].Value;
 
-            // int fromX = 1;
-            // int fromY = 2;
+            // Highlight the selected piece (blue) and valid moves (yellow)
+            var highlightMoves = validMoves.Select(m => new Position(m.x, m.y)).ToList();
+            Console.WriteLine();
+            Console.Clear();
+            board.PrintBoard(selectedPiece.Position, highlightMoves);
+            Console.WriteLine($"You selected piece at ({selectedPiece.Position.X},{selectedPiece.Position.Y})");
 
-            // int toX = 2;
-            // int toY = 3;
+            Console.WriteLine("Select a position to move to:");
+            for (int i = 0; i < validMoves.Count; i++)
+                Console.WriteLine($"{i + 1}. ({validMoves[i].x},{validMoves[i].y})");
 
+            Console.Write("Enter number: ");
+            string? moveInput = Console.ReadLine();
 
-            
+            if (!int.TryParse(moveInput, out int moveChoice) || moveChoice <= 0 || moveChoice > validMoves.Count)
+            {
+                Console.WriteLine("Invalid move selection.");
+                continue;
+            }
 
+            var chosenMove = validMoves[moveChoice - 1];
+            var move = new Move(
+                new Position(selectedPiece.Position.X, selectedPiece.Position.Y),
+                new Position(chosenMove.x, chosenMove.y)
+            );
 
+            if (game.ValidateMove(move))
+            {
+                game.ApplyMove(move);
 
-            // Try applying move
-            // try
-            // {
-            //     if (game.ValidateMove(move))
-            //     {
-            //         game.ApplyMove(move);
-            //         // if (!game.IsGameOver(game.CurrentPlayer.Color))  
-            //         board.PrintBoard();
-            //         // {
-            //         // game.SwitchTurn();
-            //         // }
-            //     }
-            // }
-            // catch (Exception ex)
-            // {
-            //     Console.WriteLine("Invalid move: " + ex.Message);
-            //     Console.ReadKey();
-            // }
+                // Print updated board
+                Console.Clear();
+                board.PrintBoard();
+                Console.WriteLine($"Moved from ({move.From.X},{move.From.Y}) → ({move.To.X},{move.To.Y})");
+            }
+            else
+            {
+                Console.WriteLine("INVALID MOVE");
+            }
         }
     }
 }

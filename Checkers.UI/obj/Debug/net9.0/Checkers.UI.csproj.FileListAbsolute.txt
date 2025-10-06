@@ -16,3 +16,22 @@ C:\Users\Zenra Afif\Documents\CSharp\CheckersGame\Checkers.UI\obj\Debug\net9.0\r
 C:\Users\Zenra Afif\Documents\CSharp\CheckersGame\Checkers.UI\obj\Debug\net9.0\Checkers.UI.pdb
 C:\Users\Zenra Afif\Documents\CSharp\CheckersGame\Checkers.UI\obj\Debug\net9.0\Checkers.UI.genruntimeconfig.cache
 C:\Users\Zenra Afif\Documents\CSharp\CheckersGame\Checkers.UI\obj\Debug\net9.0\ref\Checkers.UI.dll
+C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.UI\bin\Debug\net9.0\Checkers.UI.exe
+C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.UI\bin\Debug\net9.0\Checkers.UI.deps.json
+C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.UI\bin\Debug\net9.0\Checkers.UI.runtimeconfig.json
+C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.UI\bin\Debug\net9.0\Checkers.UI.dll
+C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.UI\bin\Debug\net9.0\Checkers.UI.pdb
+C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.UI\bin\Debug\net9.0\Checkers.Backend.dll
+C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.UI\bin\Debug\net9.0\Checkers.Backend.pdb
+C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.UI\obj\Debug\net9.0\Checkers.UI.csproj.AssemblyReference.cache
+C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.UI\obj\Debug\net9.0\Checkers.UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.UI\obj\Debug\net9.0\Checkers.UI.AssemblyInfoInputs.cache
+C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.UI\obj\Debug\net9.0\Checkers.UI.AssemblyInfo.cs
+C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.UI\obj\Debug\net9.0\Checkers.UI.csproj.CoreCompileInputs.cache
+C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.UI\obj\Debug\net9.0\Checkers.UI.sourcelink.json
+C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.UI\obj\Debug\net9.0\Checkers.DAC8E777.Up2Date
+C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.UI\obj\Debug\net9.0\Checkers.UI.dll
+C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.UI\obj\Debug\net9.0\refint\Checkers.UI.dll
+C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.UI\obj\Debug\net9.0\Checkers.UI.pdb
+C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.UI\obj\Debug\net9.0\Checkers.UI.genruntimeconfig.cache
+C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.UI\obj\Debug\net9.0\ref\Checkers.UI.dll

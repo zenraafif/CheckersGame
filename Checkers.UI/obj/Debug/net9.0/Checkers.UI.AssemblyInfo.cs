@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Checkers.UI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+818af0488c77aef88bd305bc958a92b8ca2c6107")]
 [assembly: System.Reflection.AssemblyProductAttribute("Checkers.UI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Checkers.UI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
