@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\microsoft\\Documents\\CSharp\\CheckersGame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5E3E5A93-25DE-4A5A-8683-95479CCE6EB3}|Checkers.UI\\Checkers.UI.csproj|c:\\users\\microsoft\\documents\\csharp\\checkersgame\\checkers.ui\\checkers.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5E3E5A93-25DE-4A5A-8683-95479CCE6EB3}|Checkers.UI\\Checkers.UI.csproj|solutionrelative:checkers.ui\\checkers.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C56C262F-94F3-4F87-8486-E9EB434951C0}|Checkers\\Checkers.csproj|c:\\users\\microsoft\\documents\\csharp\\checkersgame\\checkers\\checkers.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C56C262F-94F3-4F87-8486-E9EB434951C0}|Checkers\\Checkers.csproj|solutionrelative:checkers\\checkers.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Checkers",
+              "DocumentMoniker": "C:\\Users\\microsoft\\Documents\\CSharp\\CheckersGame\\Checkers\\Checkers.csproj",
+              "RelativeDocumentMoniker": "Checkers\\Checkers.csproj",
+              "ToolTip": "C:\\Users\\microsoft\\Documents\\CSharp\\CheckersGame\\Checkers\\Checkers.csproj",
+              "RelativeToolTip": "Checkers\\Checkers.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-06T04:20:52.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Checkers.UI",
+              "DocumentMoniker": "C:\\Users\\microsoft\\Documents\\CSharp\\CheckersGame\\Checkers.UI\\Checkers.UI.csproj",
+              "RelativeDocumentMoniker": "Checkers.UI\\Checkers.UI.csproj",
+              "ToolTip": "C:\\Users\\microsoft\\Documents\\CSharp\\CheckersGame\\Checkers.UI\\Checkers.UI.csproj",
+              "RelativeToolTip": "Checkers.UI\\Checkers.UI.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-06T04:08:04.096Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
