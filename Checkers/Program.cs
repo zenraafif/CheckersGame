@@ -75,7 +75,15 @@ class Program
             var validMoves = movableList[choice - 1].Value;
 
             // Highlight the selected piece (blue) and valid moves (yellow)
-            var highlightMoves = validMoves.Select(m => new Position(m.x, m.y)).ToList();
+            var highlightMoves = new List<Position>();
+
+            foreach (var movedd in validMoves)
+            {
+                var pos = new Position(movedd.x, movedd.y);
+                highlightMoves.Add(pos);
+            }
+
+
             Console.WriteLine();
             Console.Clear();
             board.PrintBoard(selectedPiece.Position, highlightMoves);
