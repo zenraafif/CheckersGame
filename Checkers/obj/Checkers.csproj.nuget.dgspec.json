@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\microsoft\\Documents\\CSharp\\CheckersGame\\Checkers\\Checkers.csproj": {}
+    "C:\\Users\\Zenra Afif\\Documents\\CSharp\\CheckersGame\\Checkers\\Checkers.csproj": {}
   },
   "projects": {
-    "C:\\Users\\microsoft\\Documents\\CSharp\\CheckersGame\\Checkers.Backend\\Checkers.Backend.csproj": {
+    "C:\\Users\\Zenra Afif\\Documents\\CSharp\\CheckersGame\\Checkers.Backend\\Checkers.Backend.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\microsoft\\Documents\\CSharp\\CheckersGame\\Checkers.Backend\\Checkers.Backend.csproj",
+        "projectUniqueName": "C:\\Users\\Zenra Afif\\Documents\\CSharp\\CheckersGame\\Checkers.Backend\\Checkers.Backend.csproj",
         "projectName": "Checkers.Backend",
-        "projectPath": "C:\\Users\\microsoft\\Documents\\CSharp\\CheckersGame\\Checkers.Backend\\Checkers.Backend.csproj",
-        "packagesPath": "C:\\Users\\microsoft\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\microsoft\\Documents\\CSharp\\CheckersGame\\Checkers.Backend\\obj\\",
+        "projectPath": "C:\\Users\\Zenra Afif\\Documents\\CSharp\\CheckersGame\\Checkers.Backend\\Checkers.Backend.csproj",
+        "packagesPath": "C:\\Users\\Zenra Afif\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Zenra Afif\\Documents\\CSharp\\CheckersGame\\Checkers.Backend\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\microsoft\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Zenra Afif\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -65,24 +65,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\microsoft\\Documents\\CSharp\\CheckersGame\\Checkers.UI\\Checkers.UI.csproj": {
+    "C:\\Users\\Zenra Afif\\Documents\\CSharp\\CheckersGame\\Checkers.UI\\Checkers.UI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\microsoft\\Documents\\CSharp\\CheckersGame\\Checkers.UI\\Checkers.UI.csproj",
+        "projectUniqueName": "C:\\Users\\Zenra Afif\\Documents\\CSharp\\CheckersGame\\Checkers.UI\\Checkers.UI.csproj",
         "projectName": "Checkers.UI",
-        "projectPath": "C:\\Users\\microsoft\\Documents\\CSharp\\CheckersGame\\Checkers.UI\\Checkers.UI.csproj",
-        "packagesPath": "C:\\Users\\microsoft\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\microsoft\\Documents\\CSharp\\CheckersGame\\Checkers.UI\\obj\\",
+        "projectPath": "C:\\Users\\Zenra Afif\\Documents\\CSharp\\CheckersGame\\Checkers.UI\\Checkers.UI.csproj",
+        "packagesPath": "C:\\Users\\Zenra Afif\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Zenra Afif\\Documents\\CSharp\\CheckersGame\\Checkers.UI\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\microsoft\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Zenra Afif\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -97,8 +97,8 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "C:\\Users\\microsoft\\Documents\\CSharp\\CheckersGame\\Checkers.Backend\\Checkers.Backend.csproj": {
-                "projectPath": "C:\\Users\\microsoft\\Documents\\CSharp\\CheckersGame\\Checkers.Backend\\Checkers.Backend.csproj"
+              "C:\\Users\\Zenra Afif\\Documents\\CSharp\\CheckersGame\\Checkers.Backend\\Checkers.Backend.csproj": {
+                "projectPath": "C:\\Users\\Zenra Afif\\Documents\\CSharp\\CheckersGame\\Checkers.Backend\\Checkers.Backend.csproj"
               }
             }
           }
@@ -134,24 +134,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\microsoft\\Documents\\CSharp\\CheckersGame\\Checkers\\Checkers.csproj": {
+    "C:\\Users\\Zenra Afif\\Documents\\CSharp\\CheckersGame\\Checkers\\Checkers.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\microsoft\\Documents\\CSharp\\CheckersGame\\Checkers\\Checkers.csproj",
+        "projectUniqueName": "C:\\Users\\Zenra Afif\\Documents\\CSharp\\CheckersGame\\Checkers\\Checkers.csproj",
         "projectName": "Checkers",
-        "projectPath": "C:\\Users\\microsoft\\Documents\\CSharp\\CheckersGame\\Checkers\\Checkers.csproj",
-        "packagesPath": "C:\\Users\\microsoft\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\microsoft\\Documents\\CSharp\\CheckersGame\\Checkers\\obj\\",
+        "projectPath": "C:\\Users\\Zenra Afif\\Documents\\CSharp\\CheckersGame\\Checkers\\Checkers.csproj",
+        "packagesPath": "C:\\Users\\Zenra Afif\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Zenra Afif\\Documents\\CSharp\\CheckersGame\\Checkers\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\microsoft\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Zenra Afif\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -166,11 +166,11 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "C:\\Users\\microsoft\\Documents\\CSharp\\CheckersGame\\Checkers.Backend\\Checkers.Backend.csproj": {
-                "projectPath": "C:\\Users\\microsoft\\Documents\\CSharp\\CheckersGame\\Checkers.Backend\\Checkers.Backend.csproj"
+              "C:\\Users\\Zenra Afif\\Documents\\CSharp\\CheckersGame\\Checkers.Backend\\Checkers.Backend.csproj": {
+                "projectPath": "C:\\Users\\Zenra Afif\\Documents\\CSharp\\CheckersGame\\Checkers.Backend\\Checkers.Backend.csproj"
               },
-              "C:\\Users\\microsoft\\Documents\\CSharp\\CheckersGame\\Checkers.UI\\Checkers.UI.csproj": {
-                "projectPath": "C:\\Users\\microsoft\\Documents\\CSharp\\CheckersGame\\Checkers.UI\\Checkers.UI.csproj"
+              "C:\\Users\\Zenra Afif\\Documents\\CSharp\\CheckersGame\\Checkers.UI\\Checkers.UI.csproj": {
+                "projectPath": "C:\\Users\\Zenra Afif\\Documents\\CSharp\\CheckersGame\\Checkers.UI\\Checkers.UI.csproj"
               }
             }
           }
@@ -206,7 +206,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

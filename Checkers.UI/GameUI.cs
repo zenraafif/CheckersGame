@@ -32,9 +32,59 @@ namespace Checkers.UI
             _board = board;
         }
 
+                public void PrintBoard(Position? selected = null, List<Position>? highlights = null)
+        {
+            highlights ??= new List<Position>();
+
+            Console.OutputEncoding = System.Text.Encoding.UTF8;
+            Console.WriteLine("    0   1   2   3   4   5   6   7");
+
+            for (int y = 7; y >= 0; y--)
+            {
+                Console.Write($" {y} ");
+                for (int x = 0; x < 8; x++)
+                {
+                    var square = _board.GetSquare(x, y);
+                    var pos = new Position(x, y);
+                    bool isSelected = selected != null && selected.X == x && selected.Y == y;
+                    bool isHighlighted = highlights.Any(p => p.X == x && p.Y == y);
+
+                    if (isSelected)
+                        Console.BackgroundColor = ConsoleColor.DarkBlue;
+                    else if (isHighlighted)
+                        Console.BackgroundColor = ConsoleColor.DarkYellow;
+                    else if ((x + y) % 2 == 0)
+                        Console.BackgroundColor = ConsoleColor.Gray;
+                    else
+                        Console.BackgroundColor = ConsoleColor.DarkGray;
+
+                    if (square.IsEmpty)
+                    {
+                        Console.Write("   ");
+                    }
+                    else
+                    {
+                        string symbol = square.Piece!.Type == PieceType.King
+                            ? (square.Piece.Color == PieceColor.White ? "♔" : "♚")
+                            : (square.Piece.Color == PieceColor.White ? "○" : "●");
+
+                        Console.ForegroundColor = square.Piece.Color == PieceColor.White
+                            ? ConsoleColor.White
+                            : ConsoleColor.Red;
+
+                        Console.Write($" {symbol} ");
+                    }
+
+                    Console.ResetColor();
+                }
+                Console.WriteLine();
+            }
+        }
+        
         public void Run()
         {
             _controller.StartGame(); // print initial board
+            PrintBoard();
 
             while (true)
             {
@@ -81,7 +131,7 @@ namespace Checkers.UI
                 var validMoves = movableList[choice - 1].Value;
 
                 Console.Clear();
-                _board.PrintBoard(selectedPiece.Position, validMoves.Select(m => new Position(m.x, m.y)).ToList());
+                PrintBoard(selectedPiece.Position, validMoves.Select(m => new Position(m.x, m.y)).ToList());
 
                 Console.WriteLine($"You selected piece at ({selectedPiece.Position.X},{selectedPiece.Position.Y})");
                 Console.WriteLine("Select a position to move to:");
@@ -109,7 +159,7 @@ namespace Checkers.UI
                     _controller.ApplyMove(move);
 
                     Console.Clear();
-                    _board.PrintBoard();
+                    PrintBoard();
                     Console.WriteLine($"Moved from ({move.From.X},{move.From.Y}) → ({move.To.X},{move.To.Y})");
                 }
                 else

@@ -21,3 +21,4 @@ C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.Backend\obj\Debug\net9
 C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.Backend\obj\Debug\net9.0\refint\Checkers.Backend.dll
 C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.Backend\obj\Debug\net9.0\Checkers.Backend.pdb
 C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.Backend\obj\Debug\net9.0\ref\Checkers.Backend.dll
+C:\Users\Zenra Afif\Documents\CSharp\CheckersGame\Checkers.Backend\obj\Debug\net9.0\Checkers.Backend.sourcelink.json

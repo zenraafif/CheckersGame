@@ -35,3 +35,4 @@ C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.UI\obj\Debug\net9.0\re
 C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.UI\obj\Debug\net9.0\Checkers.UI.pdb
 C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.UI\obj\Debug\net9.0\Checkers.UI.genruntimeconfig.cache
 C:\Users\microsoft\Documents\CSharp\CheckersGame\Checkers.UI\obj\Debug\net9.0\ref\Checkers.UI.dll
+C:\Users\Zenra Afif\Documents\CSharp\CheckersGame\Checkers.UI\obj\Debug\net9.0\Checkers.UI.sourcelink.json
